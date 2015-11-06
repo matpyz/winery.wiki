@@ -8,7 +8,7 @@ Masz przed sobą nasze wspólne repozytorium i być może zadajesz sobie powyżs
 ### Wstępna Konfiguracja
 
 Najpierw upewnij się, że masz skonfigurowany klucz RSA, czyli masz klucz prywatny w ~/.ssh a klucz publiczny na githubie.
-Masz wlasny klucz RSA podpiety do konta? Swietnie, git bedzie mogl cie laczyc z repo przez protokol ssh.
+Masz własny klucz RSA podpięty do konta? Świetnie, git będzie mógł Cię łączyć z repo przez protokól ssh.
 
 Odpal terminal i przejdź do jakiegoś folderu, np. ~/Documents.
 Wpisz tam 'git clone git@github.com:mpyzik/winery.git'.
