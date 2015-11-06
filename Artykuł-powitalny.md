@@ -12,7 +12,7 @@ Masz wlasny klucz RSA podpiety do konta? Swietnie, git bedzie mogl cie laczyc z 
 
 Odpal terminal i przejdź do jakiegoś folderu, np. ~/Documents.
 Wpisz tam 'git clone git@github.com:mpyzik/winery.git'.
-Efekt powinien być taki, ze skopiowałeś wlaśnie repozytorium do folderu winery w folderze bieżacym.
+Efekt powinien być taki, ze skopiowałeś właśnie repozytorium do folderu winery w folderze bieżacym.
 Ponadto, wie już ono, gdzie jest jego oryginalna wersja.
 
 Niestety, nie mozesz jeszcze wysyłać modyfikacji do wspolnego repo.
@@ -20,22 +20,22 @@ Musisz najpierw uzyskać do tego uprawnienia od administatora repo, innymi słow
 
 ### Co dalej?
 
-Dowiedz sie, co sie stanie, gdy odpalisz program *git* z argumentami:
- * branch - tworzy/usuwa galaz (raczej nie uzywac samowolnie, by nie robic balaganu)
- * checkout - zmienia aktywna (aktualnie pokazywana) galaz
- * add - zaznacza pliki, ktorych zminay chcesz zaraz zapamietac
- * commit - po uzyciu add mozna zapisac zmiany ta komeda i nadac im zbiorczy opis
- * push - wysyla zapamietane lokalne zmiany do zdalnego repo (tego tutaj)
- * fetch - sciaga zmiany z glownego repo do lokalnego (uzyj tego przed rozpoczeciem pracy)
- * pull - to co fetch, ale jeszcze od razu przechodzi do nowej wersji (o ile sie da tak latwo)
+Dowiedz się, co się stanie, gdy odpalisz program *git* z argumentami:
+ * branch - tworzy/usuwa gałąź (raczej nie używać samowolnie, by nie robić bałaganu)
+ * checkout - zmienia aktywną (aktualnie pokazywaną) gałąź
+ * add - zaznacza pliki, których zmiany chcesz zaraz zapamiętać
+ * commit - po użyciu add można zapisać zmiany tą komendą i nadać im zbiorczy opis
+ * push - wysyła zapamiętane lokalnie zmiany do zdalnego repo (tego tutaj)
+ * fetch - sciąga zmiany z glównego repo do lokalnego
+ * pull - to samo, co fetch, ale jeszcze od razu przechodzi do nowej wersji
 
-Niestety, czesem dwie osoby zmienia ten sam plik. Do takich nieszczesc wymyslono ponizsze narzedzia:
- * merge - laczenie skonfliktowanych wersji projektu (grubsza sprawa, obys nie musial z tym walczyc)
- * rebase - do rozwiazywania latwych, wrecz pozornych konfliktow (choc moze tez napsuc)
+Niestety, czesem dwie osoby zmienią ten sam plik. Do takich nieszczęść wymyślono poniższe narzędzia:
+ * merge - łaczenie skonfliktowanych wersji projektu (grubsza sprawa, obyś nie musiał z tym walczycć
+ * rebase - do rozwiązywania pewnego rodzaju łatwych, wręcz pozornych konfliktów (choć może też napsuć)
 
-## Galezie
+## Gałęzie
 
-Doswiadczenie uczy, ze kazdy "feature" powinien byc rozwijany w innej galezi, a zatem uprasza sie, by:
- * nie rzucac pull request na galaz master bez dobrego powodu - ta galaz jest glowna i ma zawierac tylko stabilny kod
- * kazda z dwoch grup miala swoja galaz, ktorych zawartosc bedzie czasem synchronizowana z masterem
- * kazda z podgrup pracujacych nad pewna fukcjonalnoscia miala oddzielna galaz, synchronizowana z galezia grupy raczej pod koniec prac nad funkcjonalnoscia, a nie co chwilę
+Doświadczenie uczy, ze każdy _feature_ powinien byc rozwijany w innej gałęzi, a zatem uprasza się, by:
+ * nie pushować na gałąź master bez dobrego powodu - ta gałąź jest główna i ma zawierać tylko stabilny kod
+ * każda z dwóch grup miała własną gałąź, której zawartość będzie czasem synchronizowana z masterem
+ * każda z podgrup pracujących nad pewną fukcjonalnościa miała oddzielną gałąź, synchronizowaną z gałęzią grupy raczej pod koniec prac nad funkcjonalnością, a nie co chwilę
