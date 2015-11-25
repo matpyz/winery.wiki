@@ -9,7 +9,7 @@ Tam odpalany jest konstruktor klasy Program, powstaje jedyna instancja klasy.
 Metodę main() należy rozumieć jako skrypt rozruchowy programu, który powienien tworzyć wszystkie niezbędne instancje
 kontrolerów i ewentualnie współdzielonych przez nie modeli (modele "na wyłączność" można utworzyć w konstruktorze kontrolera). Wspomniany konstruktor klasy Program oczekuje jako parametrów właśnie utworzonych kontrolerów - aby Twój komponent zadziałał, dopisz go do listy argumentów konstruktora, wówczas ten dopisze go do zakładek.
 
-Twórca komponentu powienien dopisać odpowiednie wywołania w procedurze main() w miarę potrzeb, ale nie ruszać reszty klasy Program. W razie obaw, piszcie do 
+Twórca komponentu powienien dopisać odpowiednie wywołania w procedurze main() w miarę potrzeb, ale nie ruszać reszty klasy Program.
 
 Odpowiedzialnością konstruktora kontrolera (pisze go autor komponentu) jest utworzenie instancji widoku z nim powiązanego oraz potrzebnych modeli. Jeżeli ten sam model jest współdzielony przez kontrolery, utwórz instancję bezpośrednio w Program.main() i wyślij jako parametr do konstruktorów.
 
